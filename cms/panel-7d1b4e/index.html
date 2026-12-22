@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>لوحة التحكم | النور للأثاث</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/site.css">
+<style>
+  [hidden] { display: none !important; }
+
+  body.panel-body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 18px;
+    background:
+      radial-gradient(900px 500px at 85% -10%, rgba(185,139,78,0.28), transparent 60%),
+      linear-gradient(160deg, #24382f 0%, #1f2724 55%, #17201c 100%);
+  }
+
+  .panel-card {
+    width: 100%;
+    max-width: 430px;
+    background: #fdfbf7;
+    border-radius: 22px;
+    padding: 34px 30px 26px;
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.35);
+  }
+
+  .panel-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+  }
+  .panel-brand svg { display: block; }
+  .panel-brand span { font-weight: 700; font-size: 16px; color: var(--ink); }
+  .panel-brand small { display: block; font-weight: 400; font-size: 12px; color: var(--ink-soft); }
+
+  .panel-card h1 { font-size: 26px; margin-bottom: 6px; }
+  .panel-sub { font-size: 15px; margin-bottom: 22px; }
+
+  .panel-card .field label { font-size: 14px; }
+  .panel-card .field input { background: #fff; }
+
+  .panel-msg {
+    min-height: 22px;
+    margin: 14px 0 0;
+    font-size: 14.5px;
+    color: #9a3b2f;
+  }
+
+  .panel-foot {
+    margin: 20px 0 0;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    font-size: 14px;
+    text-align: center;
+  }
+  .panel-foot a { color: var(--ink-soft); }
+  .panel-foot a:hover { color: var(--wood-dark); }
+
+  .dash-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 20px 0 22px;
+  }
+  .dash-cell {
+    background: var(--paper-alt);
+    border-radius: 12px;
+    padding: 12px 8px;
+    text-align: center;
+  }
+  .dash-cell strong { display: block; font-size: 22px; color: var(--green); }
+  .dash-cell span { font-size: 12.5px; color: var(--ink-soft); }
+  .dash-note { font-size: 14px; margin-bottom: 20px; }
+  .stamp { font-size: 13px; color: var(--ink-soft); margin-bottom: 18px; }
+</style>
+</head>
+<body class="panel-body">
+
+<main class="panel-card" id="login-view">
+  <div class="panel-brand">
+    <svg viewBox="0 0 40 40" width="34" height="34" role="presentation">
+      <rect x="3" y="3" width="34" height="34" rx="10" fill="#2f4a3f"/>
+      <path d="M11 27V15.5l9-5.5 9 5.5V27" fill="none" stroke="#e9dcc4" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M16.5 27v-6.5h7V27" fill="none" stroke="#b98b4e" stroke-width="2.4" stroke-linejoin="round"/>
+    </svg>
+    <span>النور للأثاث<small>إدارة الموقع</small></span>
+  </div>
+
+  <h1>تسجيل الدخول</h1>
+  <p class="panel-sub">الدخول مخصص لموظفي الشركة فقط.</p>
+
+  <form id="login-form" novalidate autocomplete="off">
+    <div class="field">
+      <label for="user-field">اسم المستخدم</label>
+      <input id="user-field" name="user-field" type="text" autocomplete="username" autocapitalize="none" spellcheck="false">
+    </div>
+    <div class="field">
+      <label for="pass-field">كلمة المرور</label>
+      <input id="pass-field" name="pass-field" type="password" autocomplete="current-password">
+    </div>
+    <button class="btn btn-primary btn-block" type="submit" id="login-submit">دخول</button>
+    <p class="panel-msg" id="panel-msg" role="alert" aria-live="polite"></p>
+  </form>
+
+  <p class="panel-foot"><a href="../../">العودة إلى الموقع</a></p>
+</main>
+
+<main class="panel-card" id="dash-view" hidden>
+  <div class="panel-brand">
+    <svg viewBox="0 0 40 40" width="34" height="34" role="presentation">
+      <rect x="3" y="3" width="34" height="34" rx="10" fill="#2f4a3f"/>
+      <path d="M11 27V15.5l9-5.5 9 5.5V27" fill="none" stroke="#e9dcc4" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M16.5 27v-6.5h7V27" fill="none" stroke="#b98b4e" stroke-width="2.4" stroke-linejoin="round"/>
+    </svg>
+    <span>النور للأثاث<small>إدارة الموقع</small></span>
+  </div>
+
+  <h1>أهلًا بيك</h1>
+  <p class="dash-note">تم تسجيل الدخول. دي نظرة سريعة على الموقع.</p>
+
+  <div class="dash-grid">
+    <div class="dash-cell"><strong>7</strong><span>طلبات جديدة</span></div>
+    <div class="dash-cell"><strong>24</strong><span>منتج منشور</span></div>
+    <div class="dash-cell"><strong>3</strong><span>رسائل</span></div>
+  </div>
+
+  <p class="stamp">آخر دخول: <span id="session-stamp">—</span></p>
+
+  <button class="btn btn-ghost btn-block" type="button" id="logout">تسجيل الخروج</button>
+</main>
+
+<script src="../../assets/panel.js"></script>
+</body>
+</html>
